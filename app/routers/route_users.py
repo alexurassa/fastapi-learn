@@ -5,7 +5,9 @@ from sqlmodel import select
 from models.user import UserPublic, UserCreate, UserModel, UserUpdate
 
 router = APIRouter(
-    prefix="/users", tags=["users"], responses={404: {"description": "User not found"}}
+    prefix="/users",
+    tags=["users"],
+    responses={404: {"description": "User not found"}},
 )
 
 
